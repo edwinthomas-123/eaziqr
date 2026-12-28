@@ -1,0 +1,18 @@
+{
+  "name": "EaziQR by EaziBusiness",
+  "short_name": "EaziQR",
+  "description": "All-in-One QR Standee & Digital Business Card for local shops in India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fb",
+  "theme_color": "#1d4ed8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
